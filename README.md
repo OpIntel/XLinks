@@ -22,7 +22,7 @@ pwnforums.as
 pwnfrm7rbf6kyerigxi677lcz5ifmoagdbqqknwdu2by27wfdst5qmqd.onion  
 
 **DarkForums**  
-darkforums.as  
+~~darkforums.as~~  
 ~~darkforums.st~~  
 ~~darkforums.ru~~  
 ~~darkforums.su~~  
